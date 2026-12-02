@@ -1,10 +1,10 @@
 Hi! My name is Pariya Palizban
 ================================
 
-Electrical Engineering graduate - Studying Master’s in Computer Science - Data Specialist - Frontend Developer
+Cybersecurity Intern @ LIST | MSc Computer Science (AI focus), University of Luxembourg | Electrical Engineering background
 --------------------------------
 
-Studying Master's in Computer Science at the university of Luxembourg</br>
+Doing my internship in LIST and studying Master's in Computer Science at the university of Luxembourg</br>
 I finished my bachelor’s in Electrical Engineering at Shahid Beheshti University.</br>
 My main interests are Machine Learning, programming and web development. </br>
 
